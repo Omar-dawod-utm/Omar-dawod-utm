@@ -1,44 +1,114 @@
-# Hi, I'm Omar Dawod 👋
+<p align="center">
+  <img src="banner.svg" width="100%" alt="Omar Dawod, Computer Networks and Security student at UTM" />
+</p>
 
-**Computer Networks and Security Student at Universiti Teknologi Malaysia (UTM)**
+<p align="center">
+  <a href="#-boot-sequence">Boot</a> ·
+  <a href="#-identity">Identity</a> ·
+  <a href="#-arsenal">Arsenal</a> ·
+  <a href="#-currently-learning">Learning</a> ·
+  <a href="#-cyber-interests">Interests</a> ·
+  <a href="#-certification-roadmap">Certifications</a> ·
+  <a href="#-mission-log">Mission Log</a> ·
+  <a href="#-open-ports">Contact</a>
+</p>
 
-📍 Johor Bahru, Malaysia
+---
 
-## About Me
+## 💻 Boot Sequence
 
-I am a Computer Science student specializing in Computer Networks and Security. I enjoy learning how systems connect and how to keep them safe. My goal is to grow into a cybersecurity professional.
+<p align="center">
+  <img src="boot-sequence.svg" width="100%" alt="Terminal showing Omar Dawod's identity and portfolio status" />
+</p>
 
-## Education
+## 🪪 Identity
 
-- **Universiti Teknologi Malaysia (UTM)**: Bachelor of Computer Science (Computer Networks and Security)
-- **ELS**: English Language Program
-- **Manahil Al-Jamea Secondary School**: Khamis Mushait, Saudi Arabia
+<p align="center">
+  <img src="identity.svg" width="100%" alt="Identity card: Omar Dawod, Computer Networks and Security student at UTM" />
+</p>
 
-## Skills
+## 🛡️ Arsenal
 
-- Computer Networking
-- Network Security
-- Computer Hardware Assembly
-- Design Thinking
-- GitHub and Markdown
-- Teamwork and Communication
+<p align="center">
+  <img src="programming-lab.svg" width="100%" alt="Programming lab: C++ core language, Python beginner" />
+</p>
 
-## Courses
+<p align="center">
+  <img src="skills.svg" width="100%" alt="Skills: programming, networking, security, hardware, tools, thinking, soft skills, languages" />
+</p>
+
+## 📡 Currently Learning
+
+<p align="center">
+  <img src="learning.svg" width="100%" alt="Currently learning: Python, networking, network security, GitHub and Markdown, design thinking" />
+</p>
+
+## 🔍 Cyber Interests
+
+<p align="center">
+  <img src="interests.svg" width="100%" alt="Cyber interests: network defense, ethical hacking, CTF, cryptography, awareness" />
+</p>
+
+## 🎓 Certification Roadmap
+
+<p align="center">
+  <img src="roadmap.svg" width="100%" alt="Certification roadmap: UTM studies, networking foundation, CCNA, Security+, advanced certificates" />
+</p>
+
+## 🚀 Mission Log
+
+| # | Mission | Due | Status | Link |
+|---|---|---|---|---|
+| 1 | Visit NALI & AI Video | 23 Nov 2026 | ✅ Completed | [Open](https://github.com/Omar-dawod-utm/TIS-eportfolio/tree/main/Assignment-1-Visit-and-AI-Video) |
+| 2 | Webinar & Poster | 23 Nov 2026 | ✅ Completed | [Open](https://github.com/Omar-dawod-utm/TIS-eportfolio/tree/main/Assignment-2-Webinar-and-Poster) |
+| 3 | Academic Report | 27 Dec 2026 | ⏳ In progress | Coming soon |
+| 4 | Newsletter | 19 Dec 2026 | ⏳ Updating | Coming soon |
+| 5 | PC Assemble Lab | 2026 | ⏳ Pending | Coming soon |
+| 6 | Design Thinking Project | 11 Jan 2027 | ⏳ In progress | Coming soon |
+
+👉 **Full e-portfolio and reflections:** [TIS-eportfolio](https://github.com/Omar-dawod-utm/TIS-eportfolio)
+
+---
+
+<details>
+<summary>🎓 <b>Education</b></summary>
+<br/>
+
+| Institution | Program | Location |
+|---|---|---|
+| **Universiti Teknologi Malaysia (UTM)** | Bachelor of Computer Science (Computer Networks and Security) | Johor Bahru, Malaysia |
+| **ELS** | English Language Program | - |
+| **Manahil Al-Jamea Secondary School** | Secondary education | Khamis Mushait, Saudi Arabia |
+
+</details>
+
+<details>
+<summary>📚 <b>Courses</b></summary>
+<br/>
 
 - Technology and Information System (SECP1513)
 - Programming Technique I (SECJ1013)
 - Discrete Structure (SECI1013)
 - Digital Logic (SECR1013)
 
-## Certificates
+</details>
+
+<details>
+<summary>📜 <b>Tests</b></summary>
+<br/>
 
 - IELTS
 - TOEFL
 
-## Honors, Awards and Projects
+</details>
 
-- [TIS e-Portfolio](https://github.com/Omar-dawod-utm/TIS-eportfolio) (PC Assembly, Design Thinking, Industry Talk)
+---
 
-## Connect with Me
+## 🔌 Open Ports
 
-- LinkedIn: [Omar Dawod] (https://www.linkedin.com/in/omar-dawod-cns)
+| Port | Service | Connect |
+|---|---|---|
+| `443` | LinkedIn | [linkedin.com/in/omar-dawod-cns](https://www.linkedin.com/in/omar-dawod-cns) |
+| `22` | GitHub e-portfolio | [TIS-eportfolio](https://github.com/Omar-dawod-utm/TIS-eportfolio) |
+
+<p align="center"><sub>Images and information from other sources are credited where they appear.</sub></p>
