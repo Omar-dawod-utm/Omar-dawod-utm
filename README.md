@@ -63,7 +63,7 @@
 | 2 | Webinar & Poster | 23 Nov 2026 | ✅ Completed | [Open](https://github.com/Omar-dawod-utm/TIS-eportfolio/tree/main/Assignment-2-Webinar-and-Poster) |
 | 3 | Academic Report | 27 Dec 2026 | ⏳ In progress | Coming soon |
 | 4 | Newsletter | 19 Dec 2026 | ✅ Completed | [Open](https://github.com/Omar-dawod-utm/TIS-eportfolio/tree/main/Assignment-4-Newsletter) |
-| 5 | PC Assemble Lab | 2026 | ⏳ Pending | Coming soon |
+| 5 | PC Assemble Lab | 2026 | ✅ Completed | [Open](https://github.com/Omar-dawod-utm/TIS-eportfolio/tree/main/PC-Assemble-Lab) |
 | 6 | Design Thinking Project | 11 Jan 2027 | ⏳ In progress | Coming soon |
 
 👉 **Full e-portfolio and reflections:** [TIS-eportfolio](https://github.com/Omar-dawod-utm/TIS-eportfolio)
